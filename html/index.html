@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>domas economy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" class="hidden">
+    <div class="backdrop"></div>
+
+    <div class="tablet">
+      <div class="topbar">
+        <div class="brand">
+          <div class="dot"></div>
+          <div>
+            <div class="title">Ekonomika</div>
+            <div class="subtitle" id="subtitle">Loading…</div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="btn ghost" id="refreshBtn">Refresh</button>
+          <button class="btn" id="closeBtn">Close</button>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="panel left">
+          <div class="searchRow">
+            <input id="search" class="input" placeholder="Search name / identifier / job…"/>
+            <select id="sort" class="input select">
+              <option value="online">Sort: Online first</option>
+              <option value="bank">Sort: Bank</option>
+              <option value="cash">Sort: Cash</option>
+              <option value="inv_money">Sort: Inv money</option>
+              <option value="vehicles">Sort: Vehicles</option>
+              <option value="name">Sort: Name</option>
+            </select>
+          </div>
+
+          <div class="stats" id="stats"></div>
+          <div class="list" id="list"></div>
+        </div>
+
+        <div class="panel right">
+          <div class="card">
+            <div class="cardTitle">Player details</div>
+            <div class="cardBody" id="details">
+              <div class="muted">Select a player from the list.</div>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:10px;">
+            <div class="cardTitle">Money tools</div>
+            <div class="cardBody">
+              <div class="muted" style="margin-bottom:10px;">
+                Select a player first.
+              </div>
+
+              <div class="grid2">
+                <input id="moneyAmount" class="input" type="number" placeholder="Amount (e.g. 50000)"/>
+                <select id="moneyAccount" class="input select">
+                  <option value="bank">Bank</option>
+                  <option value="money">Cash (ESX)</option>
+                  <option value="black_money">Black money</option>
+                </select>
+              </div>
+
+              <div class="btnRow">
+                <button class="btn ghost" id="btnSet">Set</button>
+                <button class="btn ghost" id="btnAdd">Add</button>
+                <button class="btn ghost" id="btnRemove">Remove</button>
+              </div>
+
+              <hr/>
+
+              <div class="grid2">
+                <input id="oxAmount" class="input" type="number" placeholder="Remove ox cash amount"/>
+                <button class="btn ghost" id="btnOxRemove">Remove ox cash item</button>
+              </div>
+
+              <div class="muted" id="oxHint" style="margin-top:8px;font-size:12px;"></div>
+            </div>
+          </div>
+
+          <div class="hint">
+            refresh
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span class="muted">domas_economy</span>
+        <span class="muted" id="timestamp"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
